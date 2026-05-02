@@ -32,5 +32,5 @@ def updateData(request,id):
 def deleteData(request,id):
     d=student.objects.get(id=id)
     d.delete()
-    return redirect('/  ')
+    return redirect('/')
 
